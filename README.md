@@ -6,7 +6,7 @@
 
 无需下载，直接打开即可：
 
-**https://fei212304-hue.github.io/enterprise-data-dashboard/**
+**https://fei212304-hue.github.io/data-clean-dashboard/**
 
 > 提示：在 GitHub 上直接点击 `.html` 文件**只能看到源代码**（且超过 1 MB 的文件 GitHub 连源码都不显示）。
 > 要看到渲染后的页面，请使用上面的 GitHub Pages 网址，或把文件下载到本地后双击打开。
@@ -150,7 +150,7 @@ python build_dashboard.py "销售数据.xlsx" \
 
 ```
 fei212304-hue. 企业数据样本·描述统计与数据清洗看板[EB/OL]. GitHub, 2026[2026-10-25].
-https://github.com/fei212304-hue/enterprise-data-dashboard.
+https://github.com/fei212304-hue/data-clean-dashboard.
 ```
 
 **BibTeX**
@@ -162,7 +162,7 @@ https://github.com/fei212304-hue/enterprise-data-dashboard.
   year         = {2026},
   publisher    = {GitHub},
   journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/fei212304-hue/enterprise-data-dashboard}}
+  howpublished = {\url{https://github.com/fei212304-hue/data-clean-dashboard}}
 }
 ```
 
